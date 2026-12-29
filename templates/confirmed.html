@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Booking confirmed{% endblock %}
+{% block content %}
+<div class="page-title">
+  <div class="container">
+    <h1>Booking confirmed</h1>
+    <p>Thank you! Your room is booked.</p>
+  </div>
+</div>
+
+<div class="container">
+  <div class="row justify-content-center">
+    <div class="col-lg-7">
+      <div class="panel text-center">
+        <h4>Your booking code</h4>
+        <div class="booking-code" id="bookingCode">{{ booking.code }}</div>
+        <div>
+          <button type="button" id="copyButton" class="btn btn-accent">
+            <i class="fa fa-clipboard" aria-hidden="true"></i> Copy code
+          </button>
+          <span id="copyMessage" class="ml-2"></span>
+        </div>
+        <div class="alert alert-warning my-4" role="alert">
+          <strong>Save this code!</strong> You need it to look up your booking.
+        </div>
+        {% include "details.html" %}
+        <a href="{{ url_for('manage') }}" class="btn btn-outline-light">Manage my booking</a>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='confirmed.js') }}"></script>
+{% endblock %}

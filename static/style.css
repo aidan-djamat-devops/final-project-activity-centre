@@ -1,0 +1,209 @@
+:root {
+  --accent: #f36100;
+  --accent-dark: #c94f00;
+  --bg: #0a0a0a;
+  --panel: #151515;
+  --border: #2c2c2c;
+  --text: #c4c4c4;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Muli', sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-family: 'Oswald', sans-serif;
+  text-transform: uppercase;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+a {
+  color: var(--accent);
+}
+
+a:hover {
+  color: #ff8a3d;
+}
+
+.navbar {
+  background: #000;
+  border-bottom: 2px solid var(--accent);
+}
+
+.navbar-brand span {
+  color: var(--accent);
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  font-family: 'Oswald', sans-serif;
+  text-transform: uppercase;
+  color: #ddd;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .active .nav-link {
+  color: var(--accent);
+}
+
+.btn-accent {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background: var(--accent-dark);
+  border-color: var(--accent-dark);
+  color: #fff;
+}
+
+.btn-outline-light {
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.hero {
+  padding: 120px 0 100px;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.85)),
+    repeating-linear-gradient(135deg, #1a1a1a 0, #1a1a1a 20px, #111 20px, #111 40px);
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.hero h1 span {
+  color: var(--accent);
+}
+
+.hero p {
+  font-size: 1.15rem;
+  max-width: 640px;
+  margin: 20px auto 30px;
+}
+
+.page-title {
+  padding: 50px 0 30px;
+  background: #111;
+  margin-bottom: 40px;
+}
+
+.page-title p {
+  margin: 0;
+}
+
+.panel,
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.panel {
+  padding: 30px;
+}
+
+.card .card-header {
+  background: #000;
+  border-bottom: 3px solid var(--accent);
+}
+
+.card-header .fa {
+  color: var(--accent);
+  font-size: 2rem;
+}
+
+.room-max {
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+.badge-closed {
+  background: #6c757d;
+  color: #fff;
+}
+
+.feature .fa {
+  color: var(--accent);
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+}
+
+label {
+  color: #fff;
+  font-weight: 600;
+}
+
+.form-control,
+.form-control:focus {
+  background: #0f0f0f;
+  color-scheme: dark;
+  border-color: #3a3a3a;
+  color: #fff;
+}
+
+.form-control:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 0.2rem rgba(243, 97, 0, 0.25);
+}
+
+select.form-control option:disabled {
+  color: #777;
+}
+
+.form-text {
+  color: #999 !important;
+}
+
+.booking-code {
+  font-family: 'Oswald', sans-serif;
+  font-size: 3.5rem;
+  letter-spacing: 6px;
+  color: var(--accent);
+  border: 2px dashed var(--accent);
+  display: inline-block;
+  padding: 10px 30px;
+  margin: 10px 0 20px;
+}
+
+.details dt {
+  color: #fff;
+}
+
+.status-cancelled {
+  color: #ff6b6b;
+}
+
+footer {
+  background: #000;
+  border-top: 1px solid var(--border);
+  padding: 20px 0;
+  margin-top: 60px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 575px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .booking-code {
+    font-size: 2.4rem;
+    padding: 8px 16px;
+  }
+}

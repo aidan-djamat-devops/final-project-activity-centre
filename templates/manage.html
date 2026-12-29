@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Manage my booking{% endblock %}
+{% block content %}
+<div class="page-title">
+  <div class="container">
+    <h1>Manage my booking</h1>
+    <p>Enter the code you got when you booked, for example AC-7K2P9.</p>
+  </div>
+</div>
+
+<div class="container">
+  <div class="row justify-content-center">
+    <div class="col-lg-7">
+      <form class="panel mb-4">
+        <label for="code">Booking code</label>
+        <div class="input-group">
+          <input type="text" id="code" name="code" class="form-control" placeholder="AC-XXXXX" autocomplete="off" value="{{ code }}">
+          <div class="input-group-append">
+            <button type="submit" class="btn btn-accent">Find booking</button>
+          </div>
+        </div>
+        {% if error %}
+        <div class="alert alert-danger mt-3 mb-0" role="alert">{{ error }}</div>
+        {% endif %}
+      </form>
+
+      {% if booking %}
+      <div class="panel">
+        <h4 class="mb-4">Your booking</h4>
+        {% include "details.html" %}
+      </div>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endblock %}

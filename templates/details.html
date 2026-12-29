@@ -1,0 +1,15 @@
+<dl class="row text-left details mb-4">
+  {% for label, value in [
+    ('Code', booking.code),
+    ('Status', booking.status),
+    ('Room', booking.room_name),
+    ('Date', booking.date|long_date),
+    ('Time', booking.slot|slot_label),
+    ('People', booking.people),
+    ('Name', booking.name),
+    ('Email', booking.email)
+  ] %}
+  <dt class="col-sm-4">{{ label }}</dt>
+  <dd class="col-sm-8">{{ value }}</dd>
+  {% endfor %}
+</dl>

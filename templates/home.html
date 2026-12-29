@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="container">
+    <h1>Book a sports room <span>in one minute</span></h1>
+    <p>Weightlifting, cardio, tennis or basketball. No account needed: book a room and get a
+      booking code. Keep the code to look up your booking later.</p>
+    <a href="{{ url_for('book') }}" class="btn btn-accent btn-lg m-2">Book a room</a>
+    <a href="{{ url_for('manage') }}" class="btn btn-outline-light btn-lg m-2">Look up my booking</a>
+  </div>
+</section>
+
+<section class="container mt-5">
+  <div class="row text-center">
+    <div class="col-md-4 mb-4 feature">
+      <i class="fa fa-calendar" aria-hidden="true"></i>
+      <h4>Pick a time</h4>
+      <p>One-hour slots from 09:00 to 21:00. Taken slots are shown as unavailable.</p>
+    </div>
+    <div class="col-md-4 mb-4 feature">
+      <i class="fa fa-user-times" aria-hidden="true"></i>
+      <h4>No account</h4>
+      <p>Just fill in your name and email. No password to remember.</p>
+    </div>
+    <div class="col-md-4 mb-4 feature">
+      <i class="fa fa-ticket" aria-hidden="true"></i>
+      <h4>Your own code</h4>
+      <p>You get a unique code like AC-7K2P9 to find your booking again.</p>
+    </div>
+  </div>
+</section>
+{% endblock %}
